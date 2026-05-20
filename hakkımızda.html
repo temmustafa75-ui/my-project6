@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<body style="background-color:  rgb(29, 29, 29);;">   
+</body>
+
+
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;600&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0a0a0a; /* Derin siyah arka plan */
+            color: #f5f5f5; /* Ana metin: Beyazın bir tonu (Off-white) */
+            font-family: 'Inter', sans-serif;
+            line-height: 1.8;
+        }
+
+        .ana {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: #ffffff; /* Saf beyaz */
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-top: 60px;
+            color: #e0e0e0; /* Gümüş beyazı */
+        }
+
+        .yazı1 {
+            font-size: 1.2rem;
+            color: #d1d1d1; /* Soft gri-beyaz */
+            border-left: 4px solid #b1060f; /* Ferrari Kırmızısı ince bir detay olarak */
+            padding-left: 20px;
+            margin: 40px 0;
+            font-style: italic;
+        }
+
+        p {
+            margin-bottom: 25px;
+            text-align: justify;
+        }
+
+        .divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #444, transparent);
+            margin: 60px 0;
+        }
+
+        .basla {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin: 50px 0;
+        }
+
+        .ozellikbaslangıc {
+            background: #151515;
+            padding: 30px;
+            border: 1px solid #222;
+        }
+
+        .ozellikbaslangıc h4 {
+            margin: 0;
+            font-size: 1.5rem;
+            color: #ffffff;
+        }
+
+        .ozellikbaslangıc p {
+            margin: 10px 0 0;
+            font-size: 0.9rem;
+            color: #aaaaaa;
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px;
+            font-size: 0.8rem;
+            color: #666;
+            border-top: 1px solid #222;
+        }
+
+        /* Beyaz tonları için sınıflar */
+        .text-silver { color: #c0c0c0; }
+        .text-ivory { color: #fffff0; }
+
+
+
+
+
+
+
+        .pozisyon a{
+  text-transform:uppercase;
+  text-decoration:none;
+  font-size: 20px;
+  font-style: italic;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color:  #0a1047;
+}
+
+
+
+
+        #anamenu{width: 100%; max-width: 1400px ;height: 100%; font-size: 18px; font-weight: 500;} 
+        #anamenu>ul{list-style: none; width: 100%; position: relative;margin: 0.1%  37.5%;}
+        #anamenu>ul>li{text-transform:uppercase; float: left; background:rgb(173, 174, 179); min-width: 120px; color:  #0a1047; height: 45px; padding:12.5px 10px; box-sizing: border-box;margin: 35px;border-top-left-radius: 10px;border-bottom-right-radius: 10px;
+         transition: all 250ms ease-out;}
+         #anamenu>ul>li:hover{background: #fff; color:rgb(14, 2, 4); border-bottom: double 6px #4b4b4b; transition: all 250ms ease-in;}
+         #anamenu>ul>li:hover>.arabalar>li{visibility: visible;}
+       
+         #anamenu>ul>li:hover>.giyim>li{visibility: visible;}
+         #anamenu>ul>li:hover>.hakkımızda>li{visibility: visible;}
+         #anamenu>ul>li:hover>.kayıt>li{visibility: visible;}
+        
+ 
+         #anamenu>ul>li>.arabalar{list-style: none; position: relative ;margin-top:10px; visibility: hidden; }
+         
+         #anamenu>ul>li>.giyim{list-style: none; position: relative; margin-top: 10px; visibility: hidden; }
+         #anamenu>ul>li>.hakkımızda{list-style: none; position: relative; margin-top: 10px;  visibility: hidden; }
+         #anamenu>ul>li>.kayıt{list-style: none; position: relative; margin-top: 10px;  visibility: hidden; }
+        
+         #anamenu>ul>li>.arabalar>li{width: 100%; height: 30px;;position: absolute; padding: 10px; text-align: center; background: #2a2929; color: #fff; margin-top: 5%px;border-top-left-radius: 25px;border-bottom-right-radius: 25px;right: 1px;}
+         #anamenu>ul>li>.arabalar>li:hover{background: #524f46; color: #090808; border-bottom: solid 2px #090808 ;}
+
+       
+         #anamenu>ul>li>.giyim>li{width: 100%; height: 30px;position: absolute; padding: 10px;  text-align: center; background: #2a2929; color: #fff; margin-top: 5px;border-top-left-radius: 25px;border-bottom-right-radius: 25px;right: 1px;}
+         #anamenu>ul>li>.giyim>li:hover{background: #524f46; color: #090808; border-bottom: solid 2px #090808 ;}
+
+         #anamenu>ul>li>.kayıt>li{width: 100%; height: 30px;position: absolute; padding: 10px;  text-align: center; background: #2a2929; color: #fff; margin-top: 5px;border-top-left-radius: 25px;border-bottom-right-radius: 25px;right: 1px;}
+         #anamenu>ul>li>.kayıt>li:hover{background: #524f46; color: #090808; border-bottom: solid 2px #090808 ;}
+
+
+         #anamenu>ul>li>.hakkımızda>li{width:100%; height: 30px;position: absolute; padding: 10px; text-align: center; background: #2a2929; color: #fff; margin-top: 5px;border-top-left-radius: 25px;border-bottom-right-radius: 25px;right: 1px;}
+         #anamenu>ul>li>.hakkımızda>li:hover{background: #524f46; color: #090808; border-bottom: solid 2px #090808 ;}
+
+
+
+         #anamenu>ul>li>.arabalar>a{font-size: 36px;font-weight: 800;color: #fff;}
+         #anamenu>ul>li>.a>a{font-size: 36px;font-weight: 800;color: #fff;}
+         #anamenu>ul>li>.hakkımızda>a{font-size: 36px;font-weight: 800;}
+         #anamenu>ul>li>.kayıt>a{font-size: 36px;font-weight: 800;}
+  
+    
+
+
+    </style>
+
+
+<div class="pozisyon">
+    <a name="ansayfa"></a>
+  <nav id="anamenu">
+     <ul>
+  
+      <a href="arabasitesi.html" target="_blank"><li>ANSAYFA </a>
+           
+      </li>
+  
+  
+  
+  
+  
+    
+  
+  <a href="arabalr.html" target="_blank"><li>giyim </a>
+           
+         </li>
+  
+  <a href="hakkımızda.html" target="_blank"> <li>hakkımızda </a>
+           
+         </li>
+  
+    <a href="hareketli_araba_menu_materyal.html" target="_blank"> <li>kayıt </a>
+           
+         </li>
+     </ul>    
+  </nav>
+  
+  </div>
+
+
+
+
+
+<div class="ana">
+    <header>
+        <h1>FERRARI</h1>
+        <p style="text-align: center; font-weight: 600;" class="text-silver">Mükemmelliğin, Hızın ve İtalyan Tutkusunun 75 Yıllık Mirası</p>
+    </header>
+
+    <section>
+        <h2>1. Bölüm: Bir Hayalin Anatomisi</h2>
+        <p>
+            Ferrari hikayesi, metalin ruhla buluştuğu, hızın bir felsefeye dönüştüğü noktada başlar. 1947 yılında Maranello'nun küçük bir atölyesinde Enzo Ferrari tarafından kurulan bu marka, otomotiv dünyasında sadece bir ulaşım aracı üreticisi olarak değil, bir mükemmeliyet sembolü olarak doğdu. Enzo'nun tek bir amacı vardı: Dünyanın en hızlı ve en güzel yarış otomobillerini inşa etmek.
+        </p>
+        <p>
+            Scuderia Ferrari'nin kökleri, Alfa Romeo'nun yarış departmanına kadar uzansa da, Ferrari ismini taşıyan ilk otomobil olan 125 S, markanın bağımsızlık manifestosuydu. 1.5 litrelik V12 motoruyla bu araç, bugünkü teknolojik üstünlüğün temel taşını oluşturdu. Ferrari için yarışmak bir seçenek değil, varoluş sebebidir. Formula 1 tarihinin en köklü ve başarılı takımı olmamız, pistlerde kazandığımız her zaferin yol otomobillerimize birer genetik miras olarak aktarılmasını sağlar.
+        </p>
+        
+        <div class="yazı1">
+            "Ben, otomobili bir sanat eseri olarak görüyorum. Ancak bu sanat eseri, saatte 300 kilometrenin üzerine çıktığında bile size güven vermeli ve kalbinizi titretmelidir."
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section>
+        <h2>2. Bölüm: Mühendisliğin Senfonisi ve Tasarım</h2>
+        <p>
+            Bir Ferrari’yi diğerlerinden ayıran en büyük özellik, mekanik aksamın bir saat ustası titizliğiyle işlenmesidir. Motorlarımız sadece güç üretmez; onlar birer enstrümandır. "Ferrari Sesi" olarak bilinen o eşsiz akustik, egzoz sistemlerinden çıkan rastgele bir gürültü değil, binlerce saatlik akustik mühendisliğin sonucudur. V8 ve V12 motorlarımızın her biri, Maranello’da elle monte edilir ve her bir parça, kusursuzluk testlerinden geçer.
+        </p>
+        <p>
+            Tasarım felsefemiz ise "Form, fonksiyonu takip eder" ilkesinin ötesine geçer. Pininfarina, Bertone ve günümüzde kendi tasarım merkezimiz olan Centro Stile Ferrari tarafından yaratılan her hat, aerodinamik bir zorunluluğun estetikle dansıdır. Havayı yaran keskin burunlar, yere basma kuvvetini artıran difüzörler ve motoru soğutan devasa kanallar, bir heykel tıraşın elinden çıkmışçasına zariftir.
+        </p>
+    </section>
+
+    <section>
+        <div class="basla">
+            <div class="ozellikbaslangıc">
+                <h4>Gelenek</h4>
+                <p>75 yılı aşkın süredir değişmeyen Maranello merkezli üretim felsefesi.</p>
+            </div>
+            <div class=" ozellikbaslangıc">
+                <h4>İnovasyon</h4>
+                <p>F1 teknolojisinin (KERS, E-Diff, DRS) sivil yollara en hızlı adaptasyonu.</p>
+            </div>
+            <div class=" ozellikbaslangıc">
+                <h4>Ayrıcalık</h4>
+                <p>Her yıl sınırlı sayıda üretim ile korunan yüksek marka değeri.</p>
+            </div>
+            <div class=" ozellikbaslangıc">
+                <h4>Tutku</h4>
+                <p>Dünya genelinde milyonlarca "Tifosi" tarafından paylaşılan ortak heyecan.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section>
+        <h2>3. Bölüm: Geleceğe Doğru - Sürdürülebilir Performans</h2>
+        <p>
+            Dünya değişiyor ve Ferrari bu değişimin öncüsü olmaya devam ediyor. Hibrit teknolojisine geçişimiz, performanstan ödün vermek değil, performansı yeniden tanımlamaktır. SF90 Stradale ve 296 GTB modellerimizle kanıtladığımız üzere, elektrik desteği Ferrari sürüş deneyimini daha keskin, daha hızlı ve daha heyecan verici hale getiriyor. 
+        </p>
+        <p>
+            Gelecek vizyonumuzda tamamen elektrikli modeller yer alırken, Ferrari ruhunun en önemli parçası olan "sürüş hissiyatı" (Driving Emotion) her zaman merkezde kalacaktır. Karbon ayak izimizi azaltırken, adrenalin seviyenizi artırmaya kararlıyız. Ferrari için sürdürülebilirlik, efsaneyi gelecek nesillere daha güçlü bir şekilde devretmektir.
+        </p>
+    </section>
+
+    <section>
+        <h2>4. Bölüm: Yaşam Tarzı ve Ayrıcalık</h2>
+        <p>
+            Ferrari sahibi olmak, bir kulübe üye olmaktan çok daha fazlasıdır. Bu, İtalyan "Dolce Vita" anlayışını, yüksek teknoloji ve lüksle harmanlamaktır. Atelier ve Tailor Made programlarımız sayesinde, her müşterimiz kendi kişiliğini otomobiline yansıtabilir. Binlerce renk seçeneği, en nadide deri döşemeler ve kişiye özel detaylarla üretilen her Ferrari, dünyada eşi benzeri olmayan bir kimlik taşır.
+        </p>
+        <p>
+            Bizim hikayemiz burada bitmiyor; her yeni modelle, her yeni yarışla ve her yeni teknolojik buluşla yeniden yazılıyor. Sizleri, sınırların zorlandığı, hayallerin gerçeğe dönüştüğü bu eşsiz yolculuğun bir parçası olmaya davet ediyoruz.
+        </p>
+    </section>
+
+    <footer>
+        &copy; 2026 8 ocak ta teslim etmek uzere olusturulmustur"<br>
+        Tüm içerik mustafa temiz tarafından hazırlanmıstır
+    </footer>
+
+</div>
+</body>
+</html>
